@@ -1,0 +1,106 @@
+body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+
+#header {
+    background-color: rgb(54, 134, 172);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#content {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: darkblue;
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+
+#content > div {
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.tieude-thanhvien {
+    color: darkred;
+}
+
+.thongtin-thanhvien {
+    color: black;
+}
+
+.tieude-baiviet {
+    color: rgb(9, 129, 9);
+}
+
+.tacgia {
+    color: rgb(177, 21, 34);
+    font-style: italic;
+}
+
+table {
+    border: 1px solid black;
+}
+
+table td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+img {
+    border: 1px solid gray;
+}
+
+video {
+    border: 2px solid darkblue;
+}
+
+.form-binh-luan {
+    border: 2px solid blue;
+    padding: 15px;
+    background-color: #e6f2ff;
+}
+
+.input-text {
+    border: 1px solid gray;
+    padding: 5px;
+}
+
+.textarea-binh-luan {
+    border: 1px solid gray;
+    padding: 5px;
+    font-family: Arial;
+}
+
+.nut-gui {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+#footer {
+    background-color: rgb(41, 41, 202);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#footer h2 {
+    color: white;
+    border-bottom: 2px solid yellow;
+}
+
+#footer p {
+    text-align: left;
+    margin-left: 20px;
+}
